@@ -1,0 +1,18 @@
+# Compiled object files and binaries
+*.o
+*.out
+*.exe
+build/
+vaccine_compliance
+run_tests
+
+# Temporary test outputs
+data/test_*.csv
+data/test_*.txt
+
+# Core dumps and OS/editor temp files
+core
+*.swp
+*~
+.DS_Store
+.vscode/
