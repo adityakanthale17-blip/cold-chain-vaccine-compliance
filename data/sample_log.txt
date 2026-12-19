@@ -1,0 +1,9 @@
+# Medical Refrigerator FRIDGE-04 - 15-minute temperature log (deg C)
+4.5
+4.8
+5.2
+8.4
+8.9
+8.5
+5.6
+4.9

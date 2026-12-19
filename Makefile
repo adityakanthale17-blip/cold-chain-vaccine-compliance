@@ -8,7 +8,7 @@ BUILD_DIR = build
 APP_BIN   = vaccine_compliance
 TEST_BIN  = run_tests
 
-CORE_SRCS = src/validation.c src/compliance.c src/batch.c
+CORE_SRCS = src/validation.c src/compliance.c src/batch.c src/file_handler.c
 APP_SRCS  = src/main.c $(CORE_SRCS)
 TEST_SRCS = $(wildcard tests/*.cpp)
 
