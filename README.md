@@ -83,6 +83,7 @@ cold-chain-vaccine-compliance/
 │   └── flowchart.png
 ├── Makefile
 ├── .gitignore
+├── LICENSE
 └── README.md
 ```
 
