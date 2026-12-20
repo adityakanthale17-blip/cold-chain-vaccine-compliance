@@ -2,13 +2,14 @@ CC       = gcc
 CXX      = g++
 CFLAGS   = -std=c11 -Wall -Wextra -Wpedantic -Iinclude
 CXXFLAGS = -std=c++17 -Wall -Wextra -Iinclude
-LDFLAGS  = -lgtest -lgtest_main -pthread
+LDFLAGS  = -lgtest_main -lgtest -pthread
 
 BUILD_DIR = build
 APP_BIN   = vaccine_compliance
 TEST_BIN  = run_tests
 
-CORE_SRCS =  src/validation.c src/compliance.c src/batch.c src/file_handler.c src/report.c
+HEADERS   = $(wildcard include/*.h)
+CORE_SRCS = src/validation.c src/compliance.c src/batch.c src/file_handler.c src/report.c
 APP_SRCS  = src/main.c $(CORE_SRCS)
 TEST_SRCS = $(wildcard tests/*.cpp)
 
@@ -23,10 +24,10 @@ all: $(APP_BIN)
 $(BUILD_DIR):
 	@mkdir -p $(BUILD_DIR)
 
-$(BUILD_DIR)/%.o: src/%.c | $(BUILD_DIR)
+$(BUILD_DIR)/%.o: src/%.c $(HEADERS) | $(BUILD_DIR)
 	$(CC) $(CFLAGS) -c $< -o $@
 
-$(BUILD_DIR)/%.o: tests/%.cpp | $(BUILD_DIR)
+$(BUILD_DIR)/%.o: tests/%.cpp $(HEADERS) | $(BUILD_DIR)
 	$(CXX) $(CXXFLAGS) -c $< -o $@
 
 $(APP_BIN): $(APP_OBJS)
