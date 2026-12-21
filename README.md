@@ -111,7 +111,7 @@ sudo apt install -y build-essential libgtest-dev
 Clone the repository and run the automated `Makefile` targets from the project root:
 
 ```bash
-git clone [https://github.com/](https://github.com/)[your-username]/cold-chain-vaccine-compliance.git
+git clone https://github.com/adityakanthale17-blip/cold-chain-vaccine-compliance.git
 cd cold-chain-vaccine-compliance
 ```
 
@@ -218,6 +218,8 @@ All module functions return standardized `ErrorCode` values (`ERR_OK`, `ERR_NULL
 * Add batch deletion and CSV export filtered by storage unit ID.
 
 ---
+
+
 
 ## Student Information
 * **Name:** Aditya Kanthale
